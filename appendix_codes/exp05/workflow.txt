@@ -1,0 +1,6 @@
+# Verification commands; run only on the lab host.
+cd ~/BSA-FINAL/EXP-05
+cd "$(cat current_run.txt)"
+cat results/correlation_statistics.csv
+cat results/bland_altman_statistics.csv
+wc -l results/*.csv
