@@ -1,0 +1,6 @@
+# Verification commands; run only on the lab host.
+cd ~/BSA-FINAL/EXP-12
+cd "$(cat current_run.txt)"
+cat results/experiment_inventory.csv
+cat results/clock_quality_summary.csv
+wc -l results/*.csv

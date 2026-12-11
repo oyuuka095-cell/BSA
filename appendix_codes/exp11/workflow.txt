@@ -1,0 +1,11 @@
+# Verification commands; run only on the lab host.
+cd ~/BSA-FINAL/EXP-11
+cd "$(cat current_run.txt)"
+cat results/windows.csv
+cat results/run_status.csv
+find pcap -name "*.pcap"
+find iperf -name "*.json"
+grep -H "dropped by kernel" raw/capture_*.txt
+python3 -u scripts/analyze_exp11.py
+tshark -n -r - -Y "tcp.port == 57500 && tcp.flags.syn == 1" -T fields -e frame.time_epoch -e ip.src -e ip.dst -e tcp.flags.ack < pcap/D05_R01.pcap
+wc -l results/*.csv

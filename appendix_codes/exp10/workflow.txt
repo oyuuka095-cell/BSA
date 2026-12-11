@@ -1,0 +1,11 @@
+# Verification commands; run only on the lab host.
+cd ~/BSA-FINAL/EXP-10
+cd "$(cat current_run.txt)"
+cat results/windows.csv
+cat results/run_status.csv
+find pcap -name "*.pcap"
+find iperf -name "*.json"
+grep -H "dropped by kernel" raw/capture_*.txt
+sudo docker stats --no-stream
+sudo cmp /opt/telegraf/telegraf.conf raw/telegraf_original.conf
+wc -l results/*.csv
