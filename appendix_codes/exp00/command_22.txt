@@ -1,0 +1,13 @@
+r = d["end"]["sum"]
+required = ("bits_per_second", "lost_percent",
+            "jitter_ms", "packets", "lost_packets")
+if r.get("sender") is not True or not all(
+        k in r for k in required):
+    raise ValueError("unverified schema")
+tx = float(r["bits_per_second"]) / 1e6
+loss = float(r["lost_percent"])
+estimated_rx = tx * (1 - loss / 100)
+jitter = float(r["jitter_ms"])
+# For each load, compute sample statistics:
+mean = statistics.mean(values)
+sd = statistics.stdev(values)

@@ -1,0 +1,2 @@
+cat results/throughput_summary.csv
+cat results/throughput_comparison.csv

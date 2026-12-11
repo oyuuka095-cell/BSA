@@ -1,0 +1,2 @@
+cat results/step_events.csv
+cat results/detection_summary.csv

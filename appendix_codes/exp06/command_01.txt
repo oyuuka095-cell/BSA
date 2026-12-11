@@ -1,0 +1,2 @@
+cat results/constant_load_summary.csv
+cat results/protocol_comparison.csv

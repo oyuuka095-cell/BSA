@@ -1,0 +1,4 @@
+run,tx_mbps,rx_mbps,transfer_mib,retransmissions
+1,40,39.8,143,2871
+2,35,34.9,125,1863
+3,33.4,33.2,119,1931

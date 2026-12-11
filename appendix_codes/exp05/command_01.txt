@@ -1,0 +1,2 @@
+cat results/correlation_statistics.csv
+cat results/bland_altman_statistics.csv

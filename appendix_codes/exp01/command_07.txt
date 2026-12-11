@@ -1,0 +1,2 @@
+cat results/baseline_statistics.csv
+cat results/pcap_statistics.csv

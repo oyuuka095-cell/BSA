@@ -1,0 +1,2 @@
+cat results/burst_events.csv
+cat results/burst_detection_summary.csv

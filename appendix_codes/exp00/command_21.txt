@@ -1,0 +1,5 @@
+# Client3
+iperf3 -s
+
+# Client1, repeat three times
+iperf3 -c 10.20.20.10 -t 30 -i 1

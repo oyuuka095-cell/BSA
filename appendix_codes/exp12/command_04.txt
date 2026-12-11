@@ -1,0 +1,3 @@
+cat results/experiment_inventory.csv
+cat results/clock_quality_summary.csv
+wc -l results/*.csv

@@ -1,0 +1,3 @@
+cat results/outage_events.csv
+cat results/recovery_summary.csv
+sudo ss -tnp | grep 57500

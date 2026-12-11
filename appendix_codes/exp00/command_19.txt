@@ -1,0 +1,5 @@
+show snmp
+show telemetry ietf subscription all
+show telemetry ietf subscription 100 detail
+show telemetry ietf subscription 101 detail
+show telemetry ietf subscription 102 detail

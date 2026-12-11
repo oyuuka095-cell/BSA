@@ -1,0 +1,2 @@
+sudo docker stats --no-stream
+cat results/resource_summary.csv
